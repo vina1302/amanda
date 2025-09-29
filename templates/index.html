@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="text-center">
+  <h1 class="fw-bold">Selamat Datang! 👋</h1>
+  <p class="lead">Ini adalah website portofolio saya, dibuat dengan Flask & Bootstrap.</p>
+  <img src="{{ url_for('static', filename='images/mandaa.jpg') }}" 
+       class="rounded-circle shadow-lg mt-3" width="200">
+</div>
+{% endblock %}

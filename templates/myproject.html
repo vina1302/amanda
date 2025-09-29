@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="text-center mb-4">My Projects 🚀</h2>
+<div class="row">
+  <div class="col-md-4">
+    <div class="card shadow-sm">
+      <img src="{{ url_for('static', filename='images/105.png') }}" class="card-img-top">
+      <div class="card-body">
+        <h5 class="card-title">Project 1</h5>
+        <p class="card-text">Kalkulator Sederhana Menggunakan Python.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-4">
+    <div class="card shadow-sm">
+      <img src="{{ url_for('static', filename='images/27.png') }}" class="card-img-top">
+      <div class="card-body">
+        <h5 class="card-title">Project 2</h5>
+        <p class="card-text">Flowgorithm Flowchart Membuat Data.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-4">
+    <div class="card shadow-sm">
+      <img src="{{ url_for('static', filename='images/41.png') }}" class="card-img-top">
+      <div class="card-body">
+        <h5 class="card-title">Project 3</h5>
+        <p class="card-text">Python Menghitung total belanja.</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
